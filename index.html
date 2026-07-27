@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="greeting-hero" aria-hidden="false">
+    <div class="greeting-card" id="greetingCard">
+      <h2 class="greeting-title" id="greetingTitle">GOOD MORNING</h2>
+      <p class="greeting-sub" id="greetingSub">Selamat datang di portofolio saya</p>
+    </div>
+  </div>
+
+  <h1>Portofolio</h1>
+
+  <nav class="dashboard-nav" aria-label="Dashboard navigation">
+    <ul>
+      <li class="nav-item active"><a href="index.html">Beranda</a></li>
+      <li class="nav-item"><a href="profil.html">Profil</a></li>
+      <li class="nav-item"><a href="tentang-saya.html">Tentang Saya</a></li>
+      <li class="nav-item"><a href="pendidikan.html">Pendidikan</a></li>
+      <li class="nav-item"><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <div class="section-title-box">
+    <span class="section-icon">👤</span>
+    <h2>biodata</h2>
+  </div>
+  <section id="biodata" class="biodata">
+    <img id="profile-photo" class="profile-photo" src="profile.jpeg" alt="Foto Yuni Marshella" width="200" height="200">
+    <div class="profile-name">YUNI MARSHELLA</div>
+  </section>
+  
+  
+
+  <div class="section-title-box">
+    <span class="section-icon">💬</span>
+    <h2>tentang saya</h2>
+  </div>
+  <section id="tentang-saya" class="about">
+    <p>Nama saya Yuni Marshella, bisa dipanggil Sella. Saya anak bungsu dari dua bersaudara dan suka hidup sehat serta berolahraga. Saat ini saya mahasiswa semester 2 jurusan Teknologi Rekayasa Perangkat Lunak D4. Saya suka hal-hal yang berbau matematika, fashion, dan terus belajar hal baru.</p>
+  </section>
+
+  <div class="section-title-box">
+    <span class="section-icon">🎓</span>
+    <h2>pendidikan</h2>
+  </div>
+  <section id="pendidikan" class="education">
+    <ul>
+      <li>SD 07 Tanjung Jabung Timur</li>
+      <li>SMP 17 Tanjung Jabung Timur</li>
+      <li>MA Tanjung Jabung Timur</li>
+    </ul>
+  </section>
+
+  
+
+  <div class="section-title-box">
+    <span class="section-icon">📞</span>
+    <h2>kontak</h2>
+  </div>
+  <section id="kontak" class="contact">
+    <ul>
+      <li class="email-item"><a href="mailto:yunimarshella@gmail.com">yunimarshella@gmail.com</a></li>
+      <li class="phone-item"><a href="tel:+6285709299586">085709299586</a></li>
+      <li class="insta-item"><a href="https://www.instagram.com" target="_blank" rel="noopener">@sc.sllao6</a></li>
+    </ul>
+  </section>
+  
+  <script>
+    (function(){
+      const title = document.getElementById('greetingTitle');
+      const sub = document.getElementById('greetingSub');
+      // lokal: malam jika jam sebelum 6 atau setelah/equal 18
+      const now = new Date();
+      const h = now.getHours();
+      const isNight = (h < 6) || (h >= 18);
+      if (isNight) {
+        title.textContent = 'GOOD NIGHT';
+        sub.textContent = 'Selamat malam di portofolio saya';
+      } else {
+        title.textContent = 'GOOD MORNING';
+        sub.textContent = 'Selamat datang di portofolio saya';
+      }
+    })();
+  </script>
+</body>
+</html>
